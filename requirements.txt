@@ -1,0 +1,6 @@
+pymupdf
+pillow
+numpy
+scipy
+# optional: click-tests the result (python3 -m playwright install chromium)
+playwright
