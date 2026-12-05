@@ -576,6 +576,8 @@ def main(work, kit, single=False, allow_thin=False, folder=False, compare_dir=No
     if M.get('host') and len(M.get('flips') or {}) < 3: thin.append(f'THIN flips: {len(M.get("flips") or {})} prepared rewrites, at least 3 are needed (10 to 20 is the target)')
     if auto_terms: thin.append(f'NOTE terms: the model had none, so {len(M["terms"])} were read from "X means ..." wording on the pages. Write your own list if the document defines terms another way')
     if auto_refs: thin.append('NOTE cross-references: the model had none, so they were derived from the section labels')
+    if not stats['cross-references'] and sum(1 for S in M['sections'] if not S.get('sheet')) >= 2 and any(re.search(r'\b(?:Clause|Article)s?\s+\d|\b[Ss]ee\s+(?:Section|Paragraph)\s+\d', b['text']) for pg in raw for b in pg['bl']):
+        thin.append('NOTE cross-references: the pages cite clauses or sections but none became a link. Label sections "Clause N" (one number each), or add "refs" to the model (see model-guide.md)')
     # the reader template sits next to this script, or in an assets folder beside the scripts folder
     tpath = next((t for t in (f'{kit}/template.html', os.path.join(kit, '..', 'assets', 'template.html'), f'{kit}/assets/template.html') if os.path.exists(t)), None)
     if not tpath: sys.exit(f'template.html not found in {kit} or in an assets folder next to it')

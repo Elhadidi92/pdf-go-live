@@ -47,7 +47,7 @@ The build finds the block on that page whose text contains those words. This sur
 | `liveKey` | `false` | Optional. Hides the own-key option in Talk in any offline file, for documents that must not leave the reader's machine |
 | `terms` | `[name, short definition, [spellings]]` | Definition in your own words, under 30 words. Leave out to let the build find "X means …" definitions |
 | `glossary` | `[first page, last page]` of the definitions | Lets a term jump to its full wording |
-| `refs` | `[{"re": regex, "map": {captured text: section key}}]` | Group 1 is looked up in `map`. Leave out to derive from section labels such as "Clause 8" |
+| `refs` | `[{"re": regex, "map": {captured text: section key}}]` | Group 1 is looked up in `map`. Leave out to derive from section labels such as "Clause 8". A grouped label such as "Clauses 7-9" gives no links on its own: add `refs`, for example `{"re": "Clause (\\d+)", "map": {"7": "pay", "8": "pay", "9": "pay"}}` |
 | `lenses` | Up to five `[id, name]` kinds of item to paint across the document | Who must act in a contract; task types in a plan |
 | `itemsTitle` | Heading for the item count in a section graph | "Obligations", "Core tasks" |
 | `tags`, `tagTitle` | `[code, name, headline]` classes for items | Your interpretation: say so in `panelNote` |
@@ -58,7 +58,7 @@ The build finds the block on that page whose text contains those words. This sur
 
 ## Section fields
 
-`k` (key), `tab` (short label on the tab), `label` ("Clause 8", "Specification"), `name`, `title` (the heading as printed), `range` `[first page, last page]`, `overview` (one sentence), `brief` (two to six points in your own words), `metrics` (`[{id, label, value, lo, hi}]`), `items` (`{lens id: [[text, tag code, [sub-items]]]}`), `rows` (`{row id: [text]}`), optional `colour`.
+`k` (key), `tab` (short label on the tab), `label` ("Clause 8", "Specification"), `name`, `title` (the heading as printed), `range` `[first page, last page]` (whole pages: two sections that share a page share its side tab), `overview` (one sentence), `brief` (two to six points in your own words), `metrics` (`[{id, label, value, lo, hi}]`), `items` (`{lens id: [[text, tag code, [sub-items]]]}`), `rows` (`{row id: [text]}`), optional `colour`.
 
 Every section's graph also shows what the build found on its pages: links to and from other sections, key numbers with their sentence, who must act, defined terms used, and duty words. Your `overview` and `brief` sit on top. A section without them is reported as `THIN`.
 
