@@ -48,13 +48,16 @@ The output is a self-contained page with no server and no account. Nothing is up
 git clone https://github.com/Elhadidi92/pdf-go-live
 cp -r pdf-go-live/skill/pdf-go-live ~/.claude/skills/
 pip install -r pdf-go-live/requirements.txt
+python3 -m playwright install chromium   # optional: only for the click-test (check.py)
 ```
+
+Downloaded the ZIP from GitHub instead of cloning? The folder is called `pdf-go-live-main`, so use that name in place of `pdf-go-live` above.
 
 Then ask Claude: *"Make this PDF live: contract.pdf"*.
 
 ### Claude.ai (Settings → Capabilities → Skills)
 
-Zip the `skill/pdf-go-live` folder and upload it. Code execution must be on.
+Download the ready-made skill zip from [Google Drive](https://drive.google.com/drive/folders/1oeDA8ekM9LznjZt0S6x-YDYS5HIh39Y6) (or zip the `skill/pdf-go-live` folder yourself) and upload it. Code execution must be on.
 
 ### Other agents
 
