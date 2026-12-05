@@ -1,0 +1,286 @@
+{
+ "title": "Sample Office Building: structural steel package",
+ "short": "Steel package",
+ "publisher": "Sample tender package (synthetic test document)",
+ "host": "claude",
+ "sections": [
+  {
+   "k": "spec",
+   "tab": "Spec",
+   "label": "Specification",
+   "name": "05 12 00 Structural steel framing",
+   "title": "Section 05 12 00 Structural Steel Framing",
+   "range": [
+    1,
+    1
+   ],
+   "overview": "What the steel must be, which standards apply, and what the Contractor has to submit before fabrication and erection.",
+   "brief": [
+    "Steel to BS EN 10025-2 S355JR, made to BS EN 1090-2 execution class EXC2.",
+    "Five submittals, each with its own trigger: shop drawings 21 days before fabrication, mill certificates before erection, welding procedures, method statement 14 days before site work, coating schedule before steel leaves the shop.",
+    "Deviations go to the Engineer within 2 working days."
+   ]
+  },
+  {
+   "k": "boq",
+   "tab": "BOQ",
+   "label": "Bill of Quantities",
+   "name": "Bill 2 Concrete and Bill 3 Steelwork",
+   "title": "Bill of Quantities: Bill 2 Concrete and Bill 3 Steelwork",
+   "range": [
+    2,
+    2
+   ],
+   "overview": "Eight priced lines in USD across concrete and steelwork, with two sub-totals and a total carried to the summary.",
+   "brief": [
+    "Rates include labour, plant and materials.",
+    "Steelwork is the biggest line: 64 t of S355 beams.",
+    "One line does not add up: open the table to see it."
+   ]
+  },
+  {
+   "k": "mom",
+   "tab": "MoM",
+   "label": "Minutes 07",
+   "name": "Structural coordination",
+   "title": "Minutes of Meeting No. 07: Structural Coordination",
+   "range": [
+    3,
+    3
+   ],
+   "overview": "Coordination meeting of 28/05/2026: fabrication is two weeks behind, three actions are open and one is closed.",
+   "brief": [
+    "Fabrication two weeks behind the baseline; recovery plan asked for within 7 days.",
+    "Revised Level 2 framing plan due 04/06/2026.",
+    "Fire rating of exposed roof steel still to be confirmed."
+   ]
+  }
+ ],
+ "start": "spec",
+ "terms": [],
+ "pulse": [
+  {
+   "label": "Shop drawing lead time does not agree",
+   "value": "21 days in the spec, 28 on S-001",
+   "must": true,
+   "blocks": [
+    {
+     "page": 1,
+     "text": "The Contractor shall submit shop drawings for approval"
+    },
+    {
+     "page": 4,
+     "text": "6. THE CONTRACTOR SHALL SUBMIT SHOP DRAWINGS FOR"
+    }
+   ]
+  },
+  {
+   "label": "Bill line 2.3 reinforcement does not add up",
+   "value": "58 t × 3,950 ≠ 219,100",
+   "must": true,
+   "blocks": [
+    {
+     "page": 2,
+     "text": "Reinforcement B500B to slabs"
+    }
+   ]
+  },
+  {
+   "label": "Steel grade",
+   "value": "S355JR to BS EN 10025-2",
+   "must": true,
+   "blocks": [
+    {
+     "page": 1,
+     "text": "Steel shall comply with BS EN 10025-2 grade"
+    },
+    {
+     "page": 5,
+     "text": "ALL STEEL GRADE S355JR UNLESS NOTED OTHERWISE. BOLTS"
+    }
+   ]
+  },
+  {
+   "label": "Fabrication behind programme",
+   "value": "2 weeks; recovery plan in 7 days",
+   "must": true,
+   "blocks": [
+    {
+     "page": 3,
+     "text": "The Contractor reported that steel fabrication is two"
+    }
+   ]
+  },
+  {
+   "label": "Revised Level 2 framing plan",
+   "value": "due 04/06/2026",
+   "must": false,
+   "blocks": [
+    {
+     "page": 3,
+     "text": "Issue revised Level 2 framing plan with trimmer"
+    }
+   ]
+  },
+  {
+   "label": "Deviations to be reported",
+   "value": "within 2 working days",
+   "must": false,
+   "blocks": [
+    {
+     "page": 1,
+     "text": "Tolerances shall be to BS EN 1090-2. Surfaces"
+    }
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "q": "When are shop drawings due?",
+   "a": "The specification says at least 21 days before fabrication starts. Note 6 on sheet S-001 says 28 days, so the two disagree.",
+   "blocks": [
+    {
+     "page": 1,
+     "text": "The Contractor shall submit shop drawings for approval"
+    },
+    {
+     "page": 4,
+     "text": "6. THE CONTRACTOR SHALL SUBMIT SHOP DRAWINGS FOR"
+    }
+   ]
+  },
+  {
+   "q": "What steel grade is specified?",
+   "a": "S355JR to BS EN 10025-2, executed to BS EN 1090-2 class EXC2. The framing plans say S355JR with grade 8.8 bolts.",
+   "blocks": [
+    {
+     "page": 1,
+     "text": "Steel shall comply with BS EN 10025-2 grade"
+    },
+    {
+     "page": 5,
+     "text": "ALL STEEL GRADE S355JR UNLESS NOTED OTHERWISE. BOLTS"
+    }
+   ]
+  },
+  {
+   "q": "What must the Contractor submit?",
+   "a": "Shop drawings, mill certificates, welding procedure specifications, an erection method statement and a fire protection coating schedule.",
+   "blocks": [
+    {
+     "page": 1,
+     "text": "The Contractor shall submit shop drawings for approval"
+    },
+    {
+     "page": 1,
+     "text": "The Contractor shall submit mill certificates for all"
+    },
+    {
+     "page": 1,
+     "text": "Welding procedure specifications shall be submitted for acceptance"
+    },
+    {
+     "page": 1,
+     "text": "The Contractor shall submit a method statement for"
+    },
+    {
+     "page": 1,
+     "text": "A fire protection coating schedule shall be submitted"
+    }
+   ]
+  },
+  {
+   "q": "Which actions are still open?",
+   "a": "7.1 revised Level 2 framing plan (AB), 7.2 fire rating of roof steel (CD) and 7.4 erection method statement (Contractor). 7.3 is closed.",
+   "blocks": [
+    {
+     "page": 3,
+     "text": "Issue revised Level 2 framing plan with trimmer"
+    },
+    {
+     "page": 3,
+     "text": "Confirm fire rating of exposed steel to the"
+    },
+    {
+     "page": 3,
+     "text": "Submit erection method statement for review"
+    }
+   ]
+  },
+  {
+   "q": "Where is the typical beam to column connection?",
+   "a": "Detail 3 on sheet S-501, called up from both framing plans.",
+   "blocks": [
+    {
+     "page": 5,
+     "text": "FOR TYPICAL BEAM TO COLUMN CONNECTION SEE DETAIL"
+    },
+    {
+     "page": 8,
+     "text": "TYPICAL BEAM TO COLUMN CONNECTION"
+    }
+   ]
+  },
+  {
+   "q": "How far behind is fabrication?",
+   "a": "Two weeks behind the baseline programme, because connection details were approved late. The Engineer asked for a recovery plan within 7 days.",
+   "blocks": [
+    {
+     "page": 3,
+     "text": "The Contractor reported that steel fabrication is two"
+    }
+   ]
+  },
+  {
+   "q": "What fire protection is required?",
+   "a": "S-001 calls for 60 minutes intumescent coating to all exposed steel, and the bill prices 1,850 m2 of it. The roof steel rating is still to be confirmed.",
+   "blocks": [
+    {
+     "page": 4,
+     "text": "7. FIRE PROTECTION: 60 MINUTES INTUMESCENT"
+    },
+    {
+     "page": 2,
+     "text": "Intumescent coating 60 min"
+    },
+    {
+     "page": 3,
+     "text": "Confirm fire rating of exposed steel to the"
+    }
+   ]
+  },
+  {
+   "q": "Is any sheet called up but missing?",
+   "a": "Yes. S-102 calls up detail 2 on S-502, which is not in this set.",
+   "blocks": [
+    {
+     "page": 6,
+     "text": "S-502"
+    }
+   ]
+  }
+ ],
+ "suggestions": [
+  "Which documents disagree?"
+ ],
+ "flips": [
+  {
+   "page": 1,
+   "text": "The Contractor shall submit shop drawings for approval",
+   "plain": "Send the shop drawings for approval at least 21 days before fabrication starts.",
+   "ar": "يقدّم المقاول الرسومات التنفيذية للاعتماد قبل بدء التصنيع بـ 21 يوماً على الأقل."
+  },
+  {
+   "page": 1,
+   "text": "Tolerances shall be to BS EN 1090-2. Surfaces",
+   "plain": "Build to the BS EN 1090-2 tolerances, blast-clean surfaces to Sa 2½, and tell the Engineer about any deviation within 2 working days.",
+   "ar": "تكون التفاوتات وفق BS EN 1090-2، وتُجهَّز الأسطح بدرجة Sa 2½، ويُبلَّغ المهندس بأي انحراف خلال يومي عمل."
+  },
+  {
+   "page": 1,
+   "text": "The Contractor shall submit a method statement for",
+   "plain": "At least 14 days before site work begins, send a method statement for erection that covers how the frame stays stable while it goes up.",
+   "ar": "قبل بدء الأعمال في الموقع بـ 14 يوماً على الأقل، يقدّم المقاول بيان طريقة للتركيب يشمل الاتزان المؤقت للهيكل."
+  }
+ ]
+}
